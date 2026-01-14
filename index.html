@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Portfolio 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="card hero bento-row">
+            <div class="glass-content">
+                <div class="hero-main">
+            <div class="profile-image">
+            </div>
+
+            <div class="info-section">
+            <span class="badge">MY Proflie</span>
+            <h1>Web Developer</h1>
+            <p class="description">더 나은 사용자 경험을 고민하고, 만들기 위해 끊임없이  성장하는 개발자입니다.</p>
+            
+            <div class="personal-info">
+                <div class="info-item">
+                    <span class="label">Name</span>
+                    <span class="value">송정화 (Song Jeong-hwa)</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Birth</span>
+                    <span class="value">2003. 08. 13</span> </div>
+                <div class="info-item">
+                    <span class="label">Email</span>
+                    <span class="value">sjhw7200@gmail.com</span> </div>
+            </div>
+    
+            <div class="inner-skills">
+              <h3>Tech Stack</h3>
+                <div class="tags">
+                  <span>JavaScript</span> <span>React</span> <span>CSS3</span><span>TypeScript</span>
+                </div>
+              </div>
+            </div>
+        </header>
+
+        <div class="section-title">
+        <h2>My Projects</h2>
+        <div class="title-underline"></div>
+    </div>
+
+    <section class="card project bento-row full-width">
+        <div class="project-header">
+            <span class="project-badge">Web Service</span>
+            <h3>대학생들을 위한 교재 생성 사이트 - NoSTACK</h3>
+        </div>
+        <div class="project-body">
+            <div class="tech-stack">
+                <strong>Tech Stack:</strong>
+                <span>JavaScript</span> <span>HTML</span> <span>CSS</span> <span>Naver_OAuth_API</span>
+            </div>
+            <ul class="project-details">
+                <li><strong>네이버 소셜 로그인(OAuth) 연동 :</strong> 외부 인증 API를 활용하여 사용자 인증 흐름 구현 + 로그인 성공 시 사용자 정보 저장 및 세션 유지 처리</li>
+                <li><strong>로컬 로그인 기능 구현:</strong> 입력값 검증 및 에러 처리 + 인증 상태에 따른 페이지 접근 제어 로직 구성 </li>
+                <li><strong>서비스 UI 제작 및 화면 흐름 설계 :</strong> 로그인 페이지 UI 구현 + 사용자 경험을 고려한 화면 전환 및 구조 설계</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="card project bento-row full-width">
+        <div class="project-header">
+            <span class="project-badge">Web Service</span>
+            <h3>외국인을 위한 세종어학당 - Korean Language School in My Hands</h3>
+        </div>
+        <div class="project-body">
+            <div class="tech-stack">
+                <strong>Tech Stack:</strong>
+                <span>JavaScript</span> <span>Google_Cloud_Vision_API(OCR)</span> <span>html2pdf</span>
+            </div>
+            <ul class="project-details">
+                <li><strong>아키텍처 및 구조 개선 :</strong> 기존 NoSTACK 프로젝트를 MVC 패턴으로 리팩토링하며 구조 재설계</li>
+                <li><strong>PDF 생성 및 다운로드 기능 개선 :</strong> 문제 생성 후 PDF 저장 시 서버 업로드와 로컬 다운로드 가능하도록 수정 + PDF 생성 라이브러리를 활용해 문제집 및 답안지 PDF 생성 기능 구현</li>
+                <li><strong>다국어 및 언어 처리 개선 :</strong> OCR 후 문제 생성 단계에서 언어 일관성 유지하도록 구조 수정</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="card project bento-row full-width">
+        <div class="project-header">
+            <span class="project-badge">AI Chrome Extension</span>
+            <span class="project-badge">Web Service</span>
+            <h3>악성 댓글 필터링 확장 프로그램</h3>
+        </div>
+        <div class="project-body">
+            <div class="tech-stack">
+                <strong>Tech Stack:</strong>
+                <span>React</span> <span>Vite</span> <span>JavaScript</span> <span>Python</span> <span></span>
+            </div>
+            <ul class="project-details">
+                <li><strong>감정 분석 모델 파인튜닝 :</strong> KcBERT 모델을 서비스 목적에 맞게 파인튜닝하여 감정 분석 모델 구축</li>
+                <li><strong>프론트엔드 - Api 연동 및 결과 출력 :</strong> 순화된 댓글 결과를 실시간으로 화면에 출력하는 UI 구현</li>
+                <li><strong>서비스 소개 웹 페이지 구현 :</strong> 서비스 소개 페이지 및 통계 시각화를 위한 통계 페이지 UI 구현</li>
+            </ul>
+        </div>
+    </section>
+
+        <footer class="card contact bento-row">
+            <div class="social-links">
+                <a href="https://github.com/Songjh0">GitHub ↗</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
